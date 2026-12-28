@@ -1,0 +1,11 @@
+name: Repo Gates
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  workflow-refs:
+    uses: trading-cz/github-action/.github/workflows/check-workflow-refs.yml@main
